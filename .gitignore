@@ -1,0 +1,12 @@
+# 依赖
+node_modules/
+
+# 运行时数据：照片都在这里
+server/data/
+server/test/.test-data/
+
+# 系统 / 编辑器
+*.log
+.DS_Store
+.vscode/
+.idea/
